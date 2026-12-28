@@ -1,0 +1,30 @@
+[
+  {
+    "id": "yesternow", "package": "com.hardboiledexpress.yesternow", "apple": "", "top": "#f98862", "spine": "#c9471a",
+    "name": "Yesternow",
+    "en": ["Where was I at 3:27?", "A clock that shows a photo you took at this same minute on another day."],
+    "ko": ["예전 3시 27분엔 뭘 보고 있었을까?", "지금 이 시각에 예전에 찍은 내 사진이 나오는 시계."],
+    "ja": ["3時27分、何してた?", "いまと同じ時刻に昔撮った写真が出てくる時計。"]
+  },
+  {
+    "id": "samewhere", "package": "com.hardboiledexpress.samewhere", "apple": "", "top": "#f9df7c", "spine": "#d9ad1f",
+    "name": "Samewhere",
+    "en": ["Who else has my weather?", "Finds the city whose weather matches yours and colors it in on your map."],
+    "ko": ["오늘 우리 동네랑 날씨가 똑같은 도시는?", "오늘 날씨가 똑같은 도시를 찾아 세계 지도를 한 곳씩 칠합니다."],
+    "ja": ["今日、うちと同じ天気の街はどこ?", "天気がそっくりな街を見つけて、世界地図を1か所ずつ塗ります。"]
+  },
+  {
+    "id": "sevenstops", "package": "com.hardboiledexpress.sevenstops", "apple": "", "top": "#09cc67", "spine": "#05793a",
+    "name": "Seven Stops",
+    "en": ["What fits in seven stops?", "Turns the subway ride you already take into reading time, then nudges you before your stop."],
+    "ko": ["일곱 역이면 어디까지 읽을까?", "매일 타는 지하철에서 남은 역만큼 읽고, 내리기 전에 알려 줍니다."],
+    "ja": ["7駅で、どこまで読める?", "いつもの地下鉄で残りの駅の分だけ読んで、降りる前にお知らせします。"]
+  },
+  {
+    "id": "hintwrap", "package": "com.hardboiledexpress.hintwrap", "apple": "", "top": "#f8b8c1", "spine": "#d4707f",
+    "name": "Hintwrap",
+    "en": ["What did they want again?", "Jot down what people say in passing. It comes back as gift ideas before their birthday."],
+    "ko": ["그때 갖고 싶다던 게 뭐였더라?", "지나가듯 한 말을 적어 두면 생일 전에 선물 후보로 꺼내 줍니다."],
+    "ja": ["欲しいもの、何だっけ?", "何気ないひと言を書いておくと、誕生日の前に贈り物の候補になります。"]
+  }
+]

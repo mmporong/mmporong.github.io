@@ -1,0 +1,51 @@
+/* One loud thing on the page: four paperbacks on a shelf. Everything else stays plain. */
+@font-face { font-family: Cover; src: url(font/BlackHanSans.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: CoverJa; src: url(font/DelaGothicOne.woff2) format("woff2"); font-display: swap; }
+
+:root { --cover: Cover, "Arial Black", sans-serif; --depth: clamp(22px, 2.6vw, 34px); color-scheme: light; }
+:lang(ja) { --cover: CoverJa, Cover, sans-serif; }
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { max-width: 1180px; margin: 0 auto; padding: 28px clamp(20px, 4vw, 48px) 56px; background: #fff; color: #000; font: 400 17px/1.55 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", "Hiragino Sans", "Yu Gothic UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+body:lang(ja) { word-break: normal; word-break: auto-phrase; line-break: strict; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #1450f5; outline-offset: 4px; }
+ul { list-style: none; padding: 0; }
+
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; }
+.mark { font: 400 25px/1.1 Cover, "Arial Black", sans-serif; text-decoration: none; }
+nav ul { display: flex; gap: 4px; }
+nav a { display: block; padding: 10px 8px; font-size: 15px; }
+nav a[aria-current] { text-decoration: none; font-weight: 700; }
+
+h1 { max-width: 21em; margin: clamp(36px, 6vw, 72px) 0 clamp(32px, 4.5vw, 56px); font-size: clamp(25px, 3.1vw, 36px); line-height: 1.3; font-weight: 600; text-wrap: balance; }
+.shelf { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: clamp(20px, 3vw, 40px); row-gap: 52px; }
+/* Every book is seen from the same spot, a little to its left, so each spine shows. */
+.app { display: flex; flex-direction: column; perspective: 1300px; perspective-origin: -30% 170px; }
+
+/* A real box: the front, and a spine turned back from its left edge. Pointing at a book turns it to face you. */
+.book { position: relative; display: block; width: calc(100% - var(--depth)); margin-left: calc(var(--depth) * .62); aspect-ratio: 100 / 158; transform-style: preserve-3d; transform-origin: 0 50%; transform: rotateY(24deg); transition: transform .45s cubic-bezier(.2, .7, .2, 1); text-decoration: none; }
+.book:hover, .book:focus-visible { transform: rotateY(4deg) translateZ(14px); }
+.front { position: absolute; inset: 0; overflow: hidden; background: var(--top); border-radius: 1px 3px 3px 1px; }
+.front::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, rgb(0 0 0 / .2) 0, rgb(255 255 255 / .26) 2.2%, rgb(0 0 0 / .1) 5%, transparent 8%); }
+.ask { position: relative; z-index: 1; display: block; padding: 9% 8% 0 11%; font: 400 clamp(21px, 2.35vw, 30px)/1.12 var(--cover); }
+.front img { position: absolute; left: 0; bottom: 0; display: block; width: 100%; height: auto; aspect-ratio: 1; -webkit-mask: linear-gradient(transparent, #000 16%); mask: linear-gradient(transparent, #000 16%); }
+.spine { position: absolute; top: 0; right: 100%; width: var(--depth); height: 100%; display: flex; align-items: center; justify-content: center; writing-mode: vertical-rl; background: linear-gradient(90deg, rgb(0 0 0 / .26), rgb(0 0 0 / .06) 45%, rgb(0 0 0 / .2)), var(--spine); color: #fff; font: 400 clamp(13px, 1.35vw, 18px)/1 Cover, sans-serif; transform-origin: 100% 50%; transform: rotateY(-90deg); }
+.book::after { content: ""; position: absolute; left: -4%; right: 2%; bottom: -13px; height: 26px; background: radial-gradient(closest-side, rgb(0 0 0 / .42), transparent); transform: translateZ(-20px); }
+
+h2 { margin-top: 34px; font-size: 20px; line-height: 1.3; font-weight: 700; }
+h2 + p { margin-top: 6px; }
+.get { margin-top: auto; padding-top: 10px; font-weight: 600; }
+.get a { display: inline-block; padding: 6px 0; margin-right: 16px; }
+.soon { margin-top: 56px; }
+footer { margin-top: clamp(56px, 8vw, 96px); padding-top: 22px; border-top: 1px solid #000; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: 15px; }
+footer p + p a { margin-left: 12px; }
+
+@media (max-width: 860px) {
+  .shelf { grid-template-columns: repeat(2, 1fr); }
+  .ask { font-size: clamp(20px, 5.1vw, 34px); }
+  .spine { font-size: 15px; }
+}
+@media (max-width: 380px) { .ask { font-size: 18px; } body { font-size: 16px; } }
+@media (prefers-reduced-motion: reduce) { .book { transition: none; } }
