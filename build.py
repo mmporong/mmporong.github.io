@@ -19,13 +19,13 @@ FILE = {'Black Han Sans': 'BlackHanSans', 'Dela Gothic One': 'DelaGothicOne'}
 SAY = {
     'en': dict(lang='English', title='Hardboiled Express: phone apps from one odd question',
                head='We make phone apps. Each one starts with an odd question.', play='Get it on Google Play', apple='Download on the App Store',
-               about='About {}', soon='Every app here is on Google Play. iPhone versions are coming.', write='Questions, bugs, odd questions of your own:', fonts='Font licenses'),
+               about='About {}', soon='Every app here is on Google Play. iPhone versions are coming out one by one.', write='Questions, bugs, odd questions of your own:', fonts='Font licenses'),
     'ko': dict(lang='한국어', title='하드보일드 익스프레스: 엉뚱한 질문에서 시작한 앱',
                head='엉뚱한 질문 하나에서 시작해 휴대폰 앱을 만듭니다.', play='Google Play에서 받기', apple='App Store에서 받기',
-               about='{} 소개', soon='모두 Google Play에 있습니다. 아이폰용도 준비하고 있습니다.', write='문의, 고칠 곳, 떠오른 엉뚱한 질문은 여기로:', fonts='글꼴 라이선스'),
+               about='{} 소개', soon='모두 Google Play에 있습니다. 아이폰용도 하나씩 나오고 있습니다.', write='문의, 고칠 곳, 떠오른 엉뚱한 질문은 여기로:', fonts='글꼴 라이선스'),
     'ja': dict(lang='日本語', title='Hardboiled Express: ちょっと変な問いから生まれたアプリ',
                head='ちょっと変な問いから、スマホアプリをつくっています。', play='Google Playで手に入れる', apple='App Storeからダウンロード',
-               about='{}について', soon='すべてGoogle Playで公開中です。iPhone版も準備しています。', write='お問い合わせ、不具合、変な問いはこちらへ:', fonts='フォントのライセンス'),
+               about='{}について', soon='すべてGoogle Playで公開中です。iPhone版も順番に公開しています。', write='お問い合わせ、不具合、変な問いはこちらへ:', fonts='フォントのライセンス'),
 }
 
 

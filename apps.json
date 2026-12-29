@@ -1,6 +1,6 @@
 [
   {
-    "id": "yesternow", "package": "com.hardboiledexpress.yesternow", "apple": "", "top": "#f98862", "spine": "#c9471a",
+    "id": "yesternow", "package": "com.hardboiledexpress.yesternow", "apple": "https://apps.apple.com/app/id6852627225", "top": "#f98862", "spine": "#c9471a",
     "name": "Yesternow",
     "en": ["Where was I at 3:27?", "A clock that shows a photo you took at this same minute on another day."],
     "ko": ["예전 3시 27분엔 뭘 보고 있었을까?", "지금 이 시각에 예전에 찍은 내 사진이 나오는 시계."],
