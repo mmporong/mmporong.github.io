@@ -29,6 +29,7 @@ SAY = {
 }
 
 
+def named(a, lang): return a.get('names', {}).get(lang, a['name'])
 def folder(lang): return '' if lang == 'en' else f'{lang}/'
 
 
@@ -62,11 +63,11 @@ def home(lang):
     books = ''
     for a in APPS:
         ask, line = a[lang]
-        name, store = html.escape(a['name']), f'https://play.google.com/store/apps/details?id={a["package"]}&hl={lang}'
+        name, store = html.escape(named(a, lang)), f'https://play.google.com/store/apps/details?id={a["package"]}&hl={lang}'
         get = f'<a href="{store}">{t["play"]}</a>' + (f'<a href="{a["apple"]}">{t["apple"]}</a>' if a['apple'] else '')
         books += f'''
 <li class="app" style="--top:{a['top']};--spine:{a['spine']}">
-<a class="book" href="/{a['id']}/" aria-label="{html.escape(t['about'].format(a['name']))}"><span class="spine" aria-hidden="true">{name}</span><span class="front"><span class="ask">{html.escape(ask)}</span><img src="{up}img/{a['id']}.webp" width="480" height="480" alt=""></span></a>
+<a class="book" href="/{a['id']}/" aria-label="{html.escape(t['about'].format(named(a, lang)))}"><span class="spine" aria-hidden="true">{name}</span><span class="front"><span class="ask">{html.escape(ask)}</span><img src="{up}img/{a['id']}.webp" width="480" height="480" alt=""></span></a>
 <h2>{name}</h2>
 <p>{html.escape(line)}</p>
 <p class="get">{get}</p>
@@ -91,7 +92,7 @@ def home(lang):
 def fonts(source):
     from fontTools import subset
     for name, langs in (('Black Han Sans', ('en', 'ko')), ('Dela Gothic One', ('ja',))):
-        text = 'Hardboiled Express' + ''.join(a['name'] + ''.join(a[l][0] for l in langs) for a in APPS)
+        text = 'Hardboiled Express' + ''.join(a['name'] + ''.join(named(a, l) + a[l][0] for l in langs) for a in APPS)
         path = next(Path(source).glob(f'*{FILE[name]}-Regular.ttf'))
         opt = subset.Options(flavor='woff2', layout_features=['*'], notdef_outline=True)
         font = subset.load_font(str(path), opt)

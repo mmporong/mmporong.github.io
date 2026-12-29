@@ -33,5 +33,9 @@
     "en": ["What did this week sound like?", "Film one second a day. Seven days of sound become the song of your week."],
     "ko": ["이번 주는 어떤 소리였을까?", "하루에 1초만 찍으면 일곱 날의 소리가 모여 이번 주 노래가 됩니다."],
     "ja": ["今週は、どんな音?", "1日1秒だけ撮ると、7日分の音が集まって今週の曲になります。"]
-  }
+  },
+  { "id": "fadstreet", "package": "com.hardboiledexpress.fadstreet", "apple": "", "top": "#ff7a6b", "spine": "#b0382b", "name": "Fadstreet", "names": {"ko": "완판왕", "ja": "流行りもの横丁"},
+    "en": ["Can you sell the shop before the fad fades?", "Open the snack shop everyone lines up for, then sell it at the peak."],
+    "ko": ["유행이 식기 전에 가게를 팔 수 있을까?", "모두가 줄 서는 가게를 열고, 유행이 꼭대기일 때 통째로 파는 고양이 게임."],
+    "ja": ["流行が冷める前に、お店を売れる?", "行列のできるお店を開いて、流行の頂点で丸ごと売るねこのゲーム。"] }
 ]
