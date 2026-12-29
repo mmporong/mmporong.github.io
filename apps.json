@@ -26,5 +26,12 @@
     "en": ["What did they want again?", "Jot down what people say in passing. It comes back as gift ideas before their birthday."],
     "ko": ["그때 갖고 싶다던 게 뭐였더라?", "지나가듯 한 말을 적어 두면 생일 전에 선물 후보로 꺼내 줍니다."],
     "ja": ["欲しいもの、何だっけ?", "何気ないひと言を書いておくと、誕生日の前に贈り物の候補になります。"]
+  },
+  {
+    "id": "weektune", "package": "com.hardboiledexpress.weektune", "apple": "", "top": "#7884ff", "spine": "#0a1fb4",
+    "name": "Weektune",
+    "en": ["What did this week sound like?", "Film one second a day. Seven days of sound become the song of your week."],
+    "ko": ["이번 주는 어떤 소리였을까?", "하루에 1초만 찍으면 일곱 날의 소리가 모여 이번 주 노래가 됩니다."],
+    "ja": ["今週は、どんな音?", "1日1秒だけ撮ると、7日分の音が集まって今週の曲になります。"]
   }
 ]
