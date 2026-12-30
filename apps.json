@@ -34,6 +34,13 @@
     "ko": ["이번 주는 어떤 소리였을까?", "하루에 1초만 찍으면 일곱 날의 소리가 모여 이번 주 노래가 됩니다."],
     "ja": ["今週は、どんな音?", "1日1秒だけ撮ると、7日分の音が集まって今週の曲になります。"]
   },
+  {
+    "id": "tofutyping", "package": "com.hardboiledexpress.tofutyping", "apple": "", "top": "#558cf3", "spine": "#0b3f94",
+    "name": "Tofu is Typing", "names": {"ko": "두부가 입력 중", "ja": "豆腐が入力中"},
+    "en": ["What would my tofu text me?", "Write one line and your heart, your fridge and your laundry answer in a group chat."],
+    "ko": ["냉장고 속 두부가 말을 건다면?", "한 줄 적으면 두부가 남은 날을 세고 심장이 커피를 세는 단톡방."],
+    "ja": ["豆腐から返事が来たら?", "ひとこと書くと、豆腐が日数を、心臓がコーヒーを数えるグループチャット。"]
+  },
   { "id": "fadstreet", "package": "com.hardboiledexpress.fadstreet", "apple": "", "top": "#ff7a6b", "spine": "#b0382b", "name": "Fadstreet", "names": {"ko": "완판왕", "ja": "流行りもの横丁"},
     "en": ["Can you sell the shop before the fad fades?", "Open the snack shop everyone lines up for, then sell it at the peak."],
     "ko": ["유행이 식기 전에 가게를 팔 수 있을까?", "모두가 줄 서는 가게를 열고, 유행이 꼭대기일 때 통째로 파는 고양이 게임."],
