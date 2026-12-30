@@ -14,7 +14,7 @@
     "ja": ["今日、うちと同じ天気の街はどこ?", "天気がそっくりな街を見つけて、世界地図を1か所ずつ塗ります。"]
   },
   {
-    "id": "sevenstops", "package": "com.hardboiledexpress.sevenstops", "apple": "", "top": "#09cc67", "spine": "#05793a",
+    "id": "sevenstops", "package": "com.hardboiledexpress.sevenstops", "apple": "https://apps.apple.com/app/id6852935683", "top": "#09cc67", "spine": "#05793a",
     "name": "Seven Stops",
     "en": ["What fits in seven stops?", "Turns the subway ride you already take into reading time, then nudges you before your stop."],
     "ko": ["일곱 역이면 어디까지 읽을까?", "매일 타는 지하철에서 남은 역만큼 읽고, 내리기 전에 알려 줍니다."],
