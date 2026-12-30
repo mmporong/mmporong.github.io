@@ -7,7 +7,7 @@
     "ja": ["3時27分、何してた?", "いまと同じ時刻に昔撮った写真が出てくる時計。"]
   },
   {
-    "id": "samewhere", "package": "com.hardboiledexpress.samewhere", "apple": "", "top": "#f9df7c", "spine": "#d9ad1f",
+    "id": "samewhere", "package": "com.hardboiledexpress.samewhere", "apple": "https://apps.apple.com/app/id6852937275", "top": "#f9df7c", "spine": "#d9ad1f",
     "name": "Samewhere",
     "en": ["Who else has my weather?", "Finds the city whose weather matches yours and colors it in on your map."],
     "ko": ["오늘 우리 동네랑 날씨가 똑같은 도시는?", "오늘 날씨가 똑같은 도시를 찾아 세계 지도를 한 곳씩 칠합니다."],
@@ -21,7 +21,7 @@
     "ja": ["7駅で、どこまで読める?", "いつもの地下鉄で残りの駅の分だけ読んで、降りる前にお知らせします。"]
   },
   {
-    "id": "hintwrap", "package": "com.hardboiledexpress.hintwrap", "apple": "", "top": "#f8b8c1", "spine": "#d4707f",
+    "id": "hintwrap", "package": "com.hardboiledexpress.hintwrap", "apple": "https://apps.apple.com/app/id6852933840", "top": "#f8b8c1", "spine": "#d4707f",
     "name": "Hintwrap",
     "en": ["What did they want again?", "Jot down what people say in passing. It comes back as gift ideas before their birthday."],
     "ko": ["그때 갖고 싶다던 게 뭐였더라?", "지나가듯 한 말을 적어 두면 생일 전에 선물 후보로 꺼내 줍니다."],
