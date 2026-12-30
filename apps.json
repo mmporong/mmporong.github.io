@@ -28,7 +28,7 @@
     "ja": ["欲しいもの、何だっけ?", "何気ないひと言を書いておくと、誕生日の前に贈り物の候補になります。"]
   },
   {
-    "id": "weektune", "package": "com.hardboiledexpress.weektune", "apple": "", "top": "#7884ff", "spine": "#0a1fb4",
+    "id": "weektune", "package": "com.hardboiledexpress.weektune", "apple": "https://apps.apple.com/app/id6853127417", "top": "#7884ff", "spine": "#0a1fb4",
     "name": "Weektune",
     "en": ["What did this week sound like?", "Film one second a day. Seven days of sound become the song of your week."],
     "ko": ["이번 주는 어떤 소리였을까?", "하루에 1초만 찍으면 일곱 날의 소리가 모여 이번 주 노래가 됩니다."],
