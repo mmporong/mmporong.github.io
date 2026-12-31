@@ -42,7 +42,28 @@
     "ja": ["豆腐から返事が来たら?", "ひとこと書くと、豆腐が日数を、心臓がコーヒーを数えるグループチャット。"]
   },
   { "id": "fadstreet", "package": "com.hardboiledexpress.fadstreet", "apple": "", "top": "#ff7a6b", "spine": "#b0382b", "name": "Fadstreet", "names": {"ko": "완판왕", "ja": "流行りもの横丁"},
-    "en": ["Can you sell the shop before the fad fades?", "Open the snack shop everyone lines up for, then sell it at the peak."],
+    "en": ["When do you sell a fad?", "Open the snack shop everyone lines up for, then sell it at the peak."],
     "ko": ["유행이 식기 전에 가게를 팔 수 있을까?", "모두가 줄 서는 가게를 열고, 유행이 꼭대기일 때 통째로 파는 고양이 게임."],
-    "ja": ["流行が冷める前に、お店を売れる?", "行列のできるお店を開いて、流行の頂点で丸ごと売るねこのゲーム。"] }
+    "ja": ["流行が冷める前に、お店を売れる?", "行列のできるお店を開いて、流行の頂点で丸ごと売るねこのゲーム。"] },
+  {
+    "id": "crashfast", "package": "com.hardboiledexpress.crashfast", "apple": "", "top": "#99e3f6", "spine": "#0b6a86",
+    "name": "Crashfast", "names": {"ko": "와장창 아침밥", "ja": "ガシャーン朝ごはん"},
+    "en": ["How do you wake a human?", "You are a hungry cat. Knock things off the shelf until your human gets up."],
+    "ko": ["자는 집사를 어떻게 깨울까?", "배고픈 고양이가 선반 위 물건을 하나씩 떨어뜨려 집사를 깨우는 게임."],
+    "ja": ["寝ている飼い主、どう起こす?", "おなかをすかせたねこが棚の物を落として、飼い主を起こすゲーム。"]
+  },
+  {
+    "id": "purrflage", "package": "com.hardboiledexpress.purrflage", "apple": "", "top": "#dac6ed", "spine": "#6c38a0",
+    "name": "Purrflage", "names": {"ko": "데굴 숨어냥", "ja": "ころころかくれ猫"},
+    "en": ["Can a cat pass for a box?", "Roll the cat to pick up patterns, then hide among the boxes in plain sight."],
+    "ko": ["고양이가 상자인 척하면 속을까?", "바닥을 굴러 무늬를 묻히고 상자 사이에 숨어 집사 눈을 속이는 고양이 퍼즐."],
+    "ja": ["ねこが箱のふり、ばれる?", "床を転がって柄をつけ、箱の間にかくれて飼い主の目をごまかすねこのパズル。"]
+  },
+  {
+    "id": "purrentage", "package": "com.hardboiledexpress.purrentage", "apple": "", "top": "#e6bb84", "spine": "#875516",
+    "name": "Purrentage", "names": {"ko": "쓱싹 반반냥", "ja": "はんぶんこねこ"},
+    "en": ["Can one line mix two cats?", "Draw a line across a cat to swap its fur, and make the kitten your guest wants."],
+    "ko": ["선 하나로 고양이 둘을 섞으면?", "고양이 위로 선을 그으면 한쪽 털이 바뀌고, 손님이 찾는 아기 고양이가 태어나는 퍼즐."],
+    "ja": ["線一本で、ねこ二匹をまぜたら?", "ねこの上に線を引くと片側の毛並みが入れかわり、お客さんが探す子猫が生まれるパズル。"]
+  }
 ]
